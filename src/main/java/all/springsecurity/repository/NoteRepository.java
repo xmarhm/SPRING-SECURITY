@@ -1,0 +1,10 @@
+package all.springsecurity.repository;
+
+import all.springsecurity.entity.Note;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface NoteRepository extends JpaRepository<Note, Integer> {
+    List<Note> getNotesByUsername(String username);
+}
